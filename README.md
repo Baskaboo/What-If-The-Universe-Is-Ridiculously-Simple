@@ -1,6 +1,8 @@
 # What if the universe is ridiculously simple?
 
+---
 
+![What if the universe is so ridiculously simple? A child replaces the equals sign in φ² = φ + 1 with an arrow — Baskaboo's interpretation of reality as a generative relation.](assets/What-If-The-Universe-Is-Ridiculously-Simple.gif)
 
 ---
 
