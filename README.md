@@ -1,11 +1,4 @@
-# What if the universe is ridiculously simple?
-
-
-![What if the universe is so ridiculously simple? A child replaces the equals sign in φ² = φ + 1 with an arrow — Baskaboo's interpretation of reality as a generative relation.](assets/What-If-The-Universe-Is-Ridiculously-Simple.gif)
-
----
-
-## What if complexity has become a tool of power?
+# What if the universe is ridiculously simple?  
 
 We were taught that the world is complex.  
 That understanding it requires exceptional intelligence, specialized education, and years of study.  
@@ -39,3 +32,8 @@ What if the universe is so ridiculously simple that this is all we need to under
 ![As Above, So Below — the flow of φ through the three worlds of Baskaboo, based on the relation φ² = φ + 1. The Four Voices — Pits, Mits, Klop and Laram — represent corresponding organizational roles across the Quantum, Atomic and Classical levels. The proposed architecture explores how the same generative principle may operate across different scales of reality.](assets/As-Above-So-Below.gif)
 
 ---
+
+![What if the universe is so ridiculously simple? A child replaces the equals sign in φ² = φ + 1 with an arrow — Baskaboo's interpretation of reality as a generative relation.](assets/What-If-The-Universe-Is-Ridiculously-Simple.gif)
+
+---
+
