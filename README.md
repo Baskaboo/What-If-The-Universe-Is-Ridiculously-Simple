@@ -37,3 +37,47 @@ What if the universe is so ridiculously simple that this is all we need to under
 
 ---
 
+## The Baskaboo Ecosystem
+
+The central repository is one doorway into a larger network of related projects. Follow the area that interests you.
+
+| Repository | Focus |
+| --- | --- |
+| [baskaboo-core](https://github.com/Baskaboo/baskaboo-core) | Central architecture and foundational texts |
+| [Donut-Hole-Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | The creation, operation and evolution of reality |
+| [baskaboo-4-voices](https://github.com/Baskaboo/baskaboo-4-voices) | The Four Voices and their relationships |
+| [baskaboo-reality-os](https://github.com/Baskaboo/baskaboo-reality-os) | The Reality OS model |
+| [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | Entry point, overview, and master directory of the Baskaboo ecosystem |
+| [The-Baskaboo-Method](https://github.com/Baskaboo/The-Baskaboo-Method) | Introspection and X-ray of how the Baskaboo method was built and works |
+| [Reality-Is-a-Loom](https://github.com/Baskaboo/Reality-Is-a-Loom) | Science, consciousness, and creativity through the Four Voices |
+| [We-Live-In-Simulation](https://github.com/Baskaboo/We-Live-In-Simulation) | The simulation hypothesis |
+| [Baskaboo-for-Curious-Minds](https://github.com/Baskaboo/Baskaboo-for-Curious-Minds) | A route for curious readers |
+| [The-Bible-Of-Baskaboo](https://github.com/Baskaboo/The-Bible-Of-Baskaboo) | The Baskaboo Bible project |
+| [Baskaboo-Disorders-and-Universe](https://github.com/Baskaboo/Baskaboo-Disorders-and-Universe) | Disorders and Universe |
+| [baskaboo-language](https://github.com/Baskaboo/baskaboo-language) | Language and protocols |
+| [baskaboo-lab](https://github.com/Baskaboo/baskaboo-lab) | Research and experiments |
+| [baskaboo-mythos](https://github.com/Baskaboo/baskaboo-mythos) | Myth and narrative |
+
+---
+
+Explore the full [Home of Baskaboo](https://github.com/Baskaboo).
+
+---
+
+The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the foundation for the creation of Baskaboo.
+
+**If we find the code by which we create, we may find the code by which we were created.**
+
+Remember & Return.
+
+— Nikos Markopoulos / Creator of Baskaboo
+
+---
+
+© 2026 Nikos Markopoulos — Baskaboo
+
+See [LICENSE.md](./LICENSE.md) for the complete legal and ethical framework.
+
+---
+
+## From Methoni, with Love
