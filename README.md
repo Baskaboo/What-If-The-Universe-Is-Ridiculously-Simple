@@ -1,6 +1,5 @@
 # What if the universe is ridiculously simple?
 
----
 
 ![What if the universe is so ridiculously simple? A child replaces the equals sign in φ² = φ + 1 with an arrow — Baskaboo's interpretation of reality as a generative relation.](assets/What-If-The-Universe-Is-Ridiculously-Simple.gif)
 
@@ -8,30 +7,30 @@
 
 ## What if complexity has become a tool of power?
 
-We were taught that the world is complex.
-That understanding it requires exceptional intelligence, specialized education, and years of study.
-That understanding reality is the privilege of the few.
+We were taught that the world is complex.  
+That understanding it requires exceptional intelligence, specialized education, and years of study.  
+That understanding reality is the privilege of the few.  
  
-We were taught to trust what we do not understand more than what we do.
-To see complexity as a sign of intelligence and simplicity as a sign of ignorance.
+We were taught to trust what we do not understand more than what we do.  
+To see complexity as a sign of intelligence and simplicity as a sign of ignorance.  
  
-What if the world is not as complex as we were taught to believe?
-What if complexity has become a tool of power?
-When understanding becomes the privilege of the few, the rest of us depend on them.
-And what remains of that power if we all suddenly begin to understand?
+What if the world is not as complex as we were taught to believe?  
+What if complexity has become a tool of power?  
+When understanding becomes the privilege of the few, the rest of us depend on them.  
+And what remains of that power if we all suddenly begin to understand?  
  
-Baskaboo doesn't argue with this logic. It steps over it.
+Baskaboo doesn't argue with this logic. It steps over it.  
 It reads the world in an ancient way that today's gatekeepers of complexity ridicule: through behavior — the one language everyone speaks and no institution records.
  
 
-Four human personalities.
-Primitive Math (−, +, ×, ÷).
-One basic school equation: φ² = φ + 1.
+Four human personalities.  
+Primitive Math (−, +, ×, ÷).  
+One basic school equation: φ² = φ + 1.  
  
-Reality is a relation, not a thing.
-And a relation can be spoken in one line.
+Reality is a relation, not a thing.  
+And a relation can be spoken in one line.  
  
-What if the universe is so ridiculously simple that this is all we need to understand it?
+What if the universe is so ridiculously simple that this is all we need to understand it?  
  
 — Baskaboo 
 
