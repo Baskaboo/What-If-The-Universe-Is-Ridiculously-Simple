@@ -33,11 +33,7 @@ What if the universe is so ridiculously simple that this is all we need to under
  
 — Baskaboo 
 
-
 ---
 
-![As Above, So Below — the flow of φ through the three worlds of Baskaboo, based on the relation φ² = φ + 1. The Four Voices — Pits, Mits, Klop and Laram — represent corresponding organizational roles across the Quantum, Atomic and Classical levels. The proposed architecture explores how the same generative principle may operate across different scales of reality.](assets/As-Above-So-Below.gif)
+![As Above, So Below — the flow of φ through the three worlds of Baskaboo, based on the relation φ² = φ + 1. The Four Voices — Pits, Mits, Klop and Laram — represent corresponding organizational roles across the Quantum, Atomic and Classical levels. The proposed architecture explores how the same generative principle may operate across different scales of reality.](Αssets/As-Above-So-Below.gif)
 
----
-
-![As Above, So Below — the flow of φ through the three worlds of Baskaboo, based on the relation φ² = φ + 1. The Four Voices — Pits, Mits, Klop and Laram — represent corresponding organizational roles across the Quantum, Atomic and Classical levels. The proposed architecture explores how the same generative principle may operate across different scales of reality.](assets/As-Above-So-Below.gif)
